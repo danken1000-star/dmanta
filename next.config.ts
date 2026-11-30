@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Statischer Export für Cloudflare (reine HTML/CSS/JS-Dateien in ./out)
+  output: "export",
 };
 
 export default nextConfig;

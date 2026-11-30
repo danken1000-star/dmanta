@@ -192,7 +192,7 @@ export function World() {
           </div>
 
           <a
-            href={`mailto:d.manta@icloud.com?subject=${encodeURIComponent(`Print-Anfrage: World #${String(lightboxIndex + 1).padStart(2, "0")}`)}`}
+            href={`mailto:dm@dmanta.ch?subject=${encodeURIComponent(`Print-Anfrage: World #${String(lightboxIndex + 1).padStart(2, "0")}`)}`}
             onClick={(e) => e.stopPropagation()}
             className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 cursor-pointer border border-white/20 px-5 py-2 font-sans text-xs uppercase tracking-[0.2em] text-white/50 transition-all hover:border-white/40 hover:text-white/80 md:bottom-8"
           >
